@@ -1,7 +1,8 @@
-# Verifying a Crimeboi build
+# Verifying an IceScream build
 
-Crimeboi is distributed as an APK, outside any app store. This page exists so that someone
-installing it for the first time can tell our build apart from a convincing copy.
+The app is distributed from icescream.monster as an APK named `crimeboi-<version>.apk`, outside
+any app store. This page exists so that someone installing it for the first time can tell our
+build apart from a convincing copy.
 
 ## Why the download-page hash is not enough on its own
 
@@ -76,7 +77,7 @@ not silently take the other with it:
 
 | Source | URL |
 | --- | --- |
-| This repository | https://github.com/<OWNER>/<REPO> |
+| This repository | https://github.com/lonwulf/icescream-releases |
 | <PLATFORM> | <URL> |
 
 The download site links to both. It is not itself a source - it is the page these exist to

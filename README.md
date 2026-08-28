@@ -1,8 +1,15 @@
-# Crimeboi — release verification
+# IceScream — release verification
 
-Crimeboi is an Android app distributed as an APK, outside any app store. This repository exists
-for one purpose: to publish the fingerprint of the key its releases are signed with, somewhere
-that is not the download site.
+This repository exists for one purpose: to publish the fingerprint of the key the app's releases
+are signed with, somewhere that is not the download site.
+
+**On the two names.** The app is distributed from **icescream.monster**, and the file you download
+is named **`crimeboi-<version>.apk`**. Both are ours — Crimeboi is the app's internal name, and it
+is what appears in the package name and in the signing certificate below. A name you did not
+expect is a perfectly good reason to stop and check, so: that one is expected. Anything else is
+not.
+
+The app is distributed as an APK, outside any app store, which is why the rest of this page exists.
 
 ## The signing certificate
 
