@@ -72,16 +72,20 @@ useful when read from somewhere an attacker holding a lookalike domain does not 
 
 ## Where this fingerprint is published
 
-Two independent sources, deliberately on different platforms so that losing control of one does
-not silently take the other with it:
-
 | Source | URL |
 | --- | --- |
 | This repository | https://github.com/lonwulf/icescream-releases |
-| <PLATFORM> | <URL> |
 
-The download site links to both. It is not itself a source - it is the page these exist to
-protect, and a convincing copy of it would carry a convincing copy of this number.
+A second source, on a different platform, is being added - deliberately not a second page under
+this same account, since losing control of one account would otherwise take both with it. It will
+be listed here when it exists, and the download site will link to both.
+
+Until then, treat this repository as the single authority: the fingerprint published here is the
+one to compare against, and a copy of it anywhere else is only as trustworthy as the place you
+found it.
+
+The download site is not a source. It is the page these exist to protect, and a convincing copy of
+it would carry an equally convincing copy of this number.
 
 Releases here are tagged and the tags are signed. `git verify-tag` on a clone tells you the tag
 was made by the key GitHub shows on the account, which is one more thing an impersonator would
